@@ -1,1 +1,0 @@
-# MNIST-Database-Weights
